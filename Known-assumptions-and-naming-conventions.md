@@ -1,4 +1,3 @@
-# Known assumptions to keep in mind during development
 This list will keep the track of known assumptions that we have made. This also include naming conventions for files and paths.
 
 ## PBR Texture loading and naming conventions
